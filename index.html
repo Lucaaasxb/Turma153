@@ -7,13 +7,68 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('imagens/turma153.jpg'),linear-gradient(rgba(255, 255, 255, 0.4), rgba(0,0,0,0.4));
+      background-size: cover;
+      background-position: center;
+      color: #fff;
+      scroll-behavior: smooth;
+      background-attachment: fixed;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+      
+    }
+    
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 10px 0;
+    }
+     
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+      position: relative;
+      bottom: 0;
+      width: 100%;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #333;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+    
+    .btn:hover {
+      background-color: #555;
+    }
+
+    .sobre-resumo {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      margin: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+  </style>
+
 <header>
   <nav>
     <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
     <ul>
       <li><a href="index.html" class="active">Home</a></li>
       <li><a href="sobre.html">Sobre</a></li>
-      <li><a href="portfólios.html">Portfólios</a></li>
+      <li><a href="portfólios.html">Alunos</a></li>
       <li><a href="blog.html">Blog</a></li>
       <li><a href="contato.html">Contato</a></li>
     </ul>
@@ -23,8 +78,7 @@
 <main>
   <section class="hero">
     <h1>Bem-vindos à Turma de Aprendizagem SENAC</h1>
-    <p>Mostrando nossos projetos e conquistas!</p>
-    <img src="imagens//turma153.jpg" alt="Banner da Turma">
+    <p>Mostrando nossos projetos, conquistas, um pouco da nossa jornada e ajudas para o mercado de trabalho!</p>
   </section>
 
   <section class="sobre-resumo">

@@ -68,7 +68,7 @@ nav a:hover, nav a.active {
 
 /* Hero */
 .hero {
-  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('../images/banner.jpg') center/cover no-repeat;
+  
   color: #fff;
   padding: 150px 20px;
 }
