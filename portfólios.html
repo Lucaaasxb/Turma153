@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfólios - Turma SENAC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="portfólios.html" class="active">Portfólios</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="portfolio-section">
+    <h1>Portfólios da Turma</h1>
+    <div class="portfolio-container">
+      <div class="card" onclick="openModal('modal1')">
+        <img src="images/aluno1.jpg" alt="Lucas Silva">
+        <h3>Lucas Silva</h3>
+        <p>Desenvolvedor Front-End</p>
+      </div>
+      <div class="card" onclick="openModal('modal2')">
+        <img src="images/aluno2.jpg" alt="Maria Souza">
+        <h3>Maria Souza</h3>
+        <p>Design UI/UX</p>
+      </div>
+      <div class="card" onclick="openModal('modal3')">
+        <img src="images/aluno3.jpg" alt="João Pereira">
+        <h3>João Pereira</h3>
+        <p>Full Stack</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modais -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal1')">&times;</span>
+      <h2>Lucas Silva</h2>
+      <p>Desenvolvedor Front-End focado em sites responsivos e interativos.</p>
+      <a href="#" target="_blank">Ver Projeto</a>
+    </div>
+  </div>
+
+  <div id="modal2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal2')">&times;</span>
+      <h2>Maria Souza</h2>
+      <p>Design UI/UX especializado em interfaces intuitivas e criativas.</p>
+      <a href="#" target="_blank">Ver Projeto</a>
+    </div>
+  </div>
+
+  <div id="modal3" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('modal3')">&times;</span>
+      <h2>João Pereira</h2>
+      <p>Full Stack, com experiência em desenvolvimento web completo.</p>
+      <a href="#" target="_blank">Ver Projeto</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 Turma SENAC. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

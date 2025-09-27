@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog - Turma SENAC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav>
+    <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="portfólios.html">Portfólios</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="blog-section">
+    <h1>Blog da Turma</h1>
+    <div class="blog-container">
+      <div class="blog-card" onclick="openModal('post1')">
+        <h3>Como criar um site responsivo</h3>
+        <p>10 dicas essenciais para desenvolver sites que se adaptam a qualquer tela.</p>
+        <span>25/09/2025</span>
+      </div>
+      <div class="blog-card" onclick="openModal('post2')">
+        <h3>Dicas de UX para iniciantes</h3>
+        <p>Principais técnicas de experiência do usuário que todo designer deve conhecer.</p>
+        <span>20/09/2025</span>
+      </div>
+    </div>
+  </section>
+
+  <div id="post1" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('post1')">&times;</span>
+      <h2>Como criar um site responsivo</h2>
+      <p>Desenvolver sites responsivos significa criar páginas que se adaptam a diferentes tamanhos de tela. Use layouts flexíveis, media queries, imagens e fontes escaláveis. Teste em celulares, tablets e desktops.</p>
+    </div>
+  </div>
+
+  <div id="post2" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('post2')">&times;</span>
+      <h2>Dicas de UX para iniciantes</h2>
+      <p>UX (User Experience) é sobre como o usuário interage com seu site. Use hierarquia clara, botões visíveis, cores harmônicas e teste com usuários reais.</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 Turma SENAC. Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
