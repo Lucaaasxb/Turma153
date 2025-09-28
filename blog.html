@@ -1,63 +1,92 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blog - Turma SENAC</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog — Portfólio Turma SENAC</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/blog.css" />
 </head>
 <body>
-<header>
-  <nav>
-    <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-      <li><a href="portfólios.html">Portfólios</a></li>
-      <li><a href="blog.html" class="active">Blog</a></li>
-      <li><a href="contato.html">Contato</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main>
-  <section class="blog-section">
-    <h1>Blog da Turma</h1>
-    <div class="blog-container">
-      <div class="blog-card" onclick="openModal('post1')">
-        <h3>Como criar um site responsivo</h3>
-        <p>10 dicas essenciais para desenvolver sites que se adaptam a qualquer tela.</p>
-        <span>25/09/2025</span>
-      </div>
-      <div class="blog-card" onclick="openModal('post2')">
-        <h3>Dicas de UX para iniciantes</h3>
-        <p>Principais técnicas de experiência do usuário que todo designer deve conhecer.</p>
-        <span>20/09/2025</span>
-      </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Turma 153</a>
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="noticias.html" class="nav-link">Notícias</a>
+        <a href="portfolio.html" class="nav-link">Alunos</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <div id="post1" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('post1')">&times;</span>
-      <h2>Como criar um site responsivo</h2>
-      <p>Desenvolver sites responsivos significa criar páginas que se adaptam a diferentes tamanhos de tela. Use layouts flexíveis, media queries, imagens e fontes escaláveis. Teste em celulares, tablets e desktops.</p>
+  <main class="container">
+    <section class="blog-hero scroll-anim">
+      <h1>Blog da Turma</h1>
+      <p>Artigos curtos, dicas práticas e tendências do mercado de trabalho.</p>
+    </section>
+
+    <section class="blog-controls scroll-anim">
+      <input id="searchInput" placeholder="Pesquisar por título ou tag..." />
+      <select id="filterSelect">
+        <option value="all">Todas</option>
+        <option value="carreira">Carreira</option>
+        <option value="dicas">Dicas</option>
+        <option value="turma">Turma</option>
+      </select>
+    </section>
+
+    <section class="posts-grid" id="postsGrid">
+      <!-- Cards gerados via JS -->
+
+      <article class="post-card scroll-anim" data-id="1">
+        <span class="post-badge">DICA</span>
+        <h3>Dicas para entrevistas de emprego</h3>
+        <p>Como preparar respostas e portfólio</p>
+        <button class="read-more" data-id="1">Ler mais</button>
+      </article>
+      <article class="post-card scroll-anim" data-id="2">
+        <span class="post-badge">CARREIRA</span>
+        <h3>Carreiras promissoras em 2025</h3>
+        <p>O que estudar e por quê</p>
+        <button class="read-more" data-id="2">Ler mais</button>
+      </article>
+      <article class="post-card scroll-anim" data-id="3">
+        <span class="post-badge">DICA</span>
+        <h3>Como montar seu portfólio</h3>
+        <p>O guia rápido para mostrar projetos</p>
+        <button class="read-more" data-id="3">Ler mais</button>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal leitura -->
+  <div id="readModal" class="read-modal">
+    <div class="read-modal-content">
+      <button class="close-read" aria-label="Fechar">✕</button>
+      <h2 id="readTitle"></h2>
+      <p id="readBody"></p>
     </div>
   </div>
 
-  <div id="post2" class="modal">
-    <div class="modal-content">
-      <span class="close" onclick="closeModal('post2')">&times;</span>
-      <h2>Dicas de UX para iniciantes</h2>
-      <p>UX (User Experience) é sobre como o usuário interage com seu site. Use hierarquia clara, botões visíveis, cores harmônicas e teste com usuários reais.</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 — Turma SENAC</small>
     </div>
-  </div>
-</main>
+  </footer>
 
-<footer>
-  <p>© 2025 Turma SENAC. Todos os direitos reservados.</p>
-</footer>
-
-<script src="script.js"></script>
+  <button id="btnTopo" title="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+  <script>
+    // Conteúdo de exemplo do blog — você pode expandir isso no arquivo script.js se quiser
+    const exemploPosts = [
+      { id:1, title: "Dicas para entrevistas de emprego", tag:"dicas", excerpt:"Como preparar respostas e portfólio", body:"Texto completo do post 1..." },
+      { id:2, title: "Carreiras promissoras em 2025", tag:"carreira", excerpt:"O que estudar e por quê", body:"Texto completo do post 2..." },
+      { id:3, title: "Como montar seu portfólio", tag:"dicas", excerpt:"O guia rápido para mostrar projetos", body:"Texto completo do post 3..." },
+      { id:4, title: "Feira de projetos da turma", tag:"turma", excerpt:"Resumo e fotos do evento", body:"Texto completo do post 4..." }
+    ];
+    window._EXEMPLO_POSTS = exemploPosts;
+  </script>
 </body>
 </html>

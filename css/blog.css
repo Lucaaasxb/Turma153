@@ -1,0 +1,15 @@
+.blog-hero{ padding:1.4rem 0; text-align:left; }
+.blog-controls{ display:flex; gap:12px; align-items:center; margin:1rem 0; }
+.blog-controls input, .blog-controls select{
+  padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit;
+}
+.posts-grid{
+  display:grid; gap:1rem; grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+}
+.post-card{
+  padding:1rem; border-radius:12px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03)); border:1px solid rgba(255,255,255,0.03);
+}
+.post-card h3{ margin-top:0 }
+.post-card p{ color:var(--muted) }
+.post-actions{ display:flex; gap:8px; margin-top:0.8rem; }
+.read-btn{ padding:8px 10px; border-radius:8px; background: linear-gradient(90deg,var(--accent2),var(--accent1)); color:#061026; font-weight:700; border:0; cursor:pointer; }

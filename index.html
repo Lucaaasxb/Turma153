@@ -1,97 +1,98 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Home - Turma SENAC</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — Portfólio Turma SENAC</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/home.css" />
 </head>
 <body>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-image: url('imagens/turma153.jpg'),linear-gradient(rgba(255, 255, 255, 0.4), rgba(0,0,0,0.4));
-      background-size: cover;
-      background-position: center;
-      color: #fff;
-      scroll-behavior: smooth;
-      background-attachment: fixed;
-      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
-      
-    }
-    
-    header {
-      background-color: #333;
-      color: #fff;
-      padding: 10px 0;
-    }
-     
-    footer {
-      background-color: #333;
-      color: #fff;
-      text-align: center;
-      padding: 10px 0;
-      position: relative;
-      bottom: 0;
-      width: 100%;
-    }
-    
-    .btn {
-      display: inline-block;
-      padding: 10px 20px;
-      background-color: #333;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 5px;
-      margin-top: 10px;
-    }
-    
-    .btn:hover {
-      background-color: #555;
-    }
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Turma 153</a>
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="noticias.html" class="nav-link">Notícias</a>
+        <a href="portfolio.html" class="nav-link">Alunos</a>
+      </nav>
+    </div>
+  </header>
 
-    .sobre-resumo {
-      background: rgba(0, 0, 0, 0.6);
-      padding: 20px;
-      margin: 20px;
-      border-radius: 10px;
-      text-align: center;
-    }
+  <main>
+    <section class="hero scroll-anim">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Portfólios & Notícias — Turma 153</h1>
+          <p>Projetos, histórias e conteúdos do mercado de trabalho — feitos por nós, para o futuro.</p>
+          <div class="hero-actions">
+            <a href="portfolio.html" class="btn primary">Ver alunos</a>
+            <a href="noticias.html" class="btn ghost">Últimas Notícias</a>
+          </div>
+        </div>
 
-  </style>
+        <div class="hero-card">
+          <div class="card-floating">
+            <img src="imagens/turma153.jpg" alt="Projeto em destaque" />
+            <div class="card-meta">
+              <h3>Familia 153</h3>
+              <p>Formando jovens para o futuro</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<header>
-  <nav>
-    <span class="menu-toggle" onclick="toggleMenu()">&#9776;</span>
-    <ul>
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="sobre.html">Sobre</a></li>
-      <li><a href="portfólios.html">Alunos</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="contato.html">Contato</a></li>
-    </ul>
-  </nav>
-</header>
+    <section class="highlights container">
+      <h2 class="section-title scroll-anim">Destaques do Mercado</h2>
+      <div class="cards">
+        <article class="feature scroll-anim" data-delay="0">
+          <span class="feature-badge">ARTIGO</span>
+          <h3>Carreiras em ascensão</h3>
+          <p>Áreas que estão em alta e como se preparar para elas.</p>
+        </article>
 
-<main>
-  <section class="hero">
-    <h1>Bem-vindos à Turma de Aprendizagem SENAC</h1>
-    <p>Mostrando nossos projetos, conquistas, um pouco da nossa jornada e ajudas para o mercado de trabalho!</p>
-  </section>
+        <article class="feature scroll-anim" data-delay="100">
+          <span class="feature-badge">DICA</span>
+          <h3>Como brilhar em entrevistas</h3>
+          <p>Checklist rápido que você pode aplicar hoje mesmo.</p>
+        </article>
 
-  <section class="sobre-resumo">
-    <h2>Sobre a Turma</h2>
-    <p>Somos uma turma dedicada ao desenvolvimento de soluções digitais com HTML, CSS e JS, aprendendo na prática no SENAC.</p>
-    <a href="sobre.html" class="btn">Saiba Mais</a>
-  </section>
-</main>
+        <article class="feature scroll-anim" data-delay="200">
+          <span class="feature-badge">TURMA</span>
+          <h3>Feira de projetos</h3>
+          <p>Resumo do evento com fotos e feedbacks.</p>
+        </article>
+      </div>
+    </section>
 
-<footer>
-  <p>© 2025 Turma SENAC. Todos os direitos reservados.</p>
-</footer>
+    <section class="newsletter container scroll-anim">
+      <div class="newsletter-box">
+        <h3>Quer receber novidades da turma?</h3>
+        <form id="subscribeForm" class="subscribe-form">
+          <input type="email" id="email" placeholder="seu@email.com"
+                 required />
+          <button class="btn primary" type="submit">Inscrever</button>
+        </form>
+        <p class="muted">Sem spam — só notícias e vagas.</p>
+      </div>
+    </section>
+  </main>
 
-<script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 — Turma 153</small>
+      <div class="socials">
+        <a href="#" aria-label="github">GH</a>
+        <a href="#" aria-label="linkedin">IN</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="btnTopo" title="Voltar ao topo">↑</button>
+
+  <script src="script.js"></script>
 </body>
 </html>

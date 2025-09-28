@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfólios — Turma SENAC</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/portfolio.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Turma 153</a>
+      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="noticias.html" class="nav-link">Notícias</a>
+        <a href="portfolio.html" class="nav-link active">Alunos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="portfolio-hero scroll-anim">
+      <h1>Portfólios dos Alunos</h1>
+      <p>Clique em um aluno para ver o projeto e os links.</p>
+    </section>
+
+    <section class="grid-portfolio" id="gridPortfolio">
+      <!-- Exemplo de cards; adicione mais -->
+      <article class="aluno-card scroll-anim" data-nome="Maria Silva"
+               data-bio="Front-end dev • UI/UX" data-links='{"github":"https://github.com","linkedin":"https://linkedin.com"}'
+               data-imagens='["imagens/joven.jpg","img/placeholder.jpg"]'>
+        <img src="imagens/joven.jpg" alt="Maria" />
+        <h3>Maria Silva</h3>
+      </article>
+
+      <article class="aluno-card scroll-anim" data-nome="João Pereira"
+               data-bio="Back-end • APIs" data-links='{"github":"https://github.com","linkedin":"https://linkedin.com"}'
+               data-imagens='["img/aluno2.jpg","img/placeholder.jpg"]'>
+        <img src="img/aluno2.jpg" alt="João" />
+        <h3>João Pereira</h3>
+      </article>
+    </section>
+  </main>
+
+  <!-- Modal do portfolio -->
+  <div id="portfolioModal" class="portfolio-modal">
+    <div class="portfolio-modal-content">
+      <button class="close-portfolio">✕</button>
+      <div class="portfolio-left">
+        <img id="portfolioImg" src="imagens/turma153.jpg" alt="imagem projeto" />
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div class="portfolio-right">
+        <h2 id="portfolioName">Nome</h2>
+        <p id="portfolioBio">Bio</p>
+        <div id="portfolioLinks" class="portfolio-links"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 — Turma SENAC</small>
+    </div>
+  </footer>
+
+  <button id="btnTopo" title="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
