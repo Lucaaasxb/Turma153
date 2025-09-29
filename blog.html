@@ -1,92 +1,58 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Blog — Portfólio Turma SENAC</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - Turma 153</title>
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/blog.css" />
 </head>
+
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">Turma 153</a>
-      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <div class="header-controls">
+        <button class="theme-toggle" id="themeToggle1">🌓</button>
+        <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      </div>
       <nav class="main-nav">
         <a href="index.html" class="nav-link">Home</a>
         <a href="blog.html" class="nav-link active">Blog</a>
         <a href="noticias.html" class="nav-link">Notícias</a>
-        <a href="portfolio.html" class="nav-link">Alunos</a>
+        <a href="portfolio.html" class="nav-link">Portfólios</a>
       </nav>
     </div>
   </header>
 
+
   <main class="container">
-    <section class="blog-hero scroll-anim">
-      <h1>Blog da Turma</h1>
-      <p>Artigos curtos, dicas práticas e tendências do mercado de trabalho.</p>
-    </section>
-
-    <section class="blog-controls scroll-anim">
-      <input id="searchInput" placeholder="Pesquisar por título ou tag..." />
-      <select id="filterSelect">
-        <option value="all">Todas</option>
-        <option value="carreira">Carreira</option>
+    <h1>Blog da Turma</h1>
+    <div class="blog-controls"
+      style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-bottom:2.2rem;">
+      <input id="searchInput" type="search" placeholder="Pesquisar posts..."
+        style="padding:0.7rem 1.2rem;border-radius:8px;border:1px solid #ccc;min-width:220px;font-size:1rem;">
+      <select id="filterSelect" style="padding:0.7rem 1.2rem;border-radius:8px;border:1px solid #ccc;font-size:1rem;">
+        <option value="all">Todos os temas</option>
+        <option value="mercado">Mercado de Trabalho</option>
+        <option value="tecnologia">Tecnologia</option>
+        <option value="design">Design</option>
+        <option value="projetos">Projetos</option>
         <option value="dicas">Dicas</option>
-        <option value="turma">Turma</option>
       </select>
-    </section>
-
-    <section class="posts-grid" id="postsGrid">
-      <!-- Cards gerados via JS -->
-
-      <article class="post-card scroll-anim" data-id="1">
-        <span class="post-badge">DICA</span>
-        <h3>Dicas para entrevistas de emprego</h3>
-        <p>Como preparar respostas e portfólio</p>
-        <button class="read-more" data-id="1">Ler mais</button>
-      </article>
-      <article class="post-card scroll-anim" data-id="2">
-        <span class="post-badge">CARREIRA</span>
-        <h3>Carreiras promissoras em 2025</h3>
-        <p>O que estudar e por quê</p>
-        <button class="read-more" data-id="2">Ler mais</button>
-      </article>
-      <article class="post-card scroll-anim" data-id="3">
-        <span class="post-badge">DICA</span>
-        <h3>Como montar seu portfólio</h3>
-        <p>O guia rápido para mostrar projetos</p>
-        <button class="read-more" data-id="3">Ler mais</button>
-      </article>
-    </section>
+    </div>
+    <div class="posts" id="posts"></div>
   </main>
 
-  <!-- Modal leitura -->
-  <div id="readModal" class="read-modal">
-    <div class="read-modal-content">
-      <button class="close-read" aria-label="Fechar">✕</button>
-      <h2 id="readTitle"></h2>
-      <p id="readBody"></p>
-    </div>
-  </div>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <small>© 2025 — Turma SENAC</small>
+      <small>© 2025 — Turma 153</small>
     </div>
   </footer>
 
-  <button id="btnTopo" title="Voltar ao topo">↑</button>
   <script src="script.js"></script>
-  <script>
-    // Conteúdo de exemplo do blog — você pode expandir isso no arquivo script.js se quiser
-    const exemploPosts = [
-      { id:1, title: "Dicas para entrevistas de emprego", tag:"dicas", excerpt:"Como preparar respostas e portfólio", body:"Texto completo do post 1..." },
-      { id:2, title: "Carreiras promissoras em 2025", tag:"carreira", excerpt:"O que estudar e por quê", body:"Texto completo do post 2..." },
-      { id:3, title: "Como montar seu portfólio", tag:"dicas", excerpt:"O guia rápido para mostrar projetos", body:"Texto completo do post 3..." },
-      { id:4, title: "Feira de projetos da turma", tag:"turma", excerpt:"Resumo e fotos do evento", body:"Texto completo do post 4..." }
-    ];
-    window._EXEMPLO_POSTS = exemploPosts;
-  </script>
 </body>
+
 </html>

@@ -3,37 +3,40 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfólios — Turma SENAC</title>
+  <title>Portfólios — Turma 153</title>
   <link rel="stylesheet" href="css/base.css" />
-  <link rel="stylesheet" href="css/portfolio.css" />
+  <link rel="stylesheet" href="css/portifolio.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html">Turma 153</a>
-      <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      <div class="header-controls">
+        <button class="theme-toggle" id="themeToggle4">🌓</button>
+        <button class="nav-toggle" aria-label="Abrir menu">☰</button>
+      </div>
       <nav class="main-nav">
         <a href="index.html" class="nav-link">Home</a>
         <a href="blog.html" class="nav-link">Blog</a>
         <a href="noticias.html" class="nav-link">Notícias</a>
-        <a href="portfolio.html" class="nav-link active">Alunos</a>
+        <a href="portfolio.html" class="nav-link active">Portfólios</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
-    <section class="portfolio-hero scroll-anim">
+    <section class="portfolio-hero scroll-anim" data-delay="0">
       <h1>Portfólios dos Alunos</h1>
       <p>Clique em um aluno para ver o projeto e os links.</p>
     </section>
 
     <section class="grid-portfolio" id="gridPortfolio">
-      <!-- Exemplo de cards; adicione mais -->
       <article class="aluno-card scroll-anim" data-nome="Maria Silva"
-               data-bio="Front-end dev • UI/UX" data-links='{"github":"https://github.com","linkedin":"https://linkedin.com"}'
-               data-imagens='["imagens/joven.jpg","img/placeholder.jpg"]'>
-        <img src="imagens/joven.jpg" alt="Maria" />
-        <h3>Maria Silva</h3>
+               data-bio="Front-end dev • Aprendiz cobasi" 
+               data-descricao="Lorem ipsum dolor sit amet, consectetur adipiscing elit. In mollis id ipsum id bibendum. Nullam a arcu efficitur, laoreet nibh non, consequat ex. Curabitur efficitur convallis fermentum. Vivamus eget turpis in magna malesuada cursus. Maecenas eget tempor tortor. Sed risus erat, molestie at luctus vitae, auctor non lectus. Sed fermentum ipsum justo, vel commodo arcu malesuada sed. Nulla et ligula sapien. Fusce ligula odio, iaculis gravida iaculis nec, varius nec dolor." data-links='{"github":"https://github.com","linkedin":"https://linkedin.com"}'
+               data-imagens='["imagens/Brian.jpg","imagens/Captura de tela 2025-05-10 124132.png"]'>
+        <img src="imagens/Brian.jpg" alt="Lucas Brian" />
+        <h3>Lucas Brian</h3>
       </article>
 
       <article class="aluno-card scroll-anim" data-nome="João Pereira"
@@ -45,12 +48,14 @@
     </section>
   </main>
 
-  <!-- Modal do portfolio -->
-  <div id="portfolioModal" class="portfolio-modal">
-    <div class="portfolio-modal-content">
-      <button class="close-portfolio">✕</button>
+  <!-- Modal do portfolio (carousel) -->
+  <div id="portfolioModal" class="portfolio-modal" aria-hidden="true">
+    <div class="portfolio-modal-content card">
+      <button class="close-portfolio" aria-label="Fechar">✕</button>
       <div class="portfolio-left">
-        <img id="portfolioImg" src="imagens/turma153.jpg" alt="imagem projeto" />
+        <button class="carousel-arrow left" id="arrowLeft" aria-label="Anterior">‹</button>
+        <img id="portfolioImg" src="imagens/Brian.jpg" alt="imagem projeto" />
+        <button class="carousel-arrow right" id="arrowRight" aria-label="Próximo">›</button>
         <div class="thumbs" id="thumbs"></div>
       </div>
       <div class="portfolio-right">
@@ -63,7 +68,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <small>© 2025 — Turma SENAC</small>
+      <small>© 2025 — Turma 153</small>
     </div>
   </footer>
 

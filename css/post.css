@@ -1,0 +1,83 @@
+/* post.css — estilo moderno para página de post individual */
+
+.post-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 60vh;
+}
+
+.post-content {
+    background: var(--card, #181c2f);
+    color: var(--text, #e6eef8);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(2, 6, 23, 0.18);
+    padding: 2.5rem 2rem;
+    max-width: 700px;
+    width: 100%;
+    margin: 2.5rem 0;
+    animation: fadeInUp 0.7s cubic-bezier(.17, .67, .32, 1);
+}
+
+.post-content h2 {
+    font-size: 2.1rem;
+    margin-bottom: 0.7rem;
+    color: var(--accent1, #7afcf6);
+}
+
+.post-content .meta {
+    color: var(--muted, #9aa4c0);
+    font-size: 0.98rem;
+    margin-bottom: 1.2rem;
+}
+
+.post-content img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 1.5rem 0;
+    box-shadow: 0 4px 18px rgba(2, 6, 23, 0.10);
+}
+
+.post-content .conteudo p {
+    font-size: 1.08rem;
+    color: var(--text, #e6eef8);
+    margin-bottom: 1.1rem;
+    line-height: 1.7;
+}
+
+.btn.voltar {
+    margin-top: 2rem;
+    background: linear-gradient(90deg, var(--accent2, #7b61ff), var(--accent1, #7afcf6));
+    color: #061026;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 0.7rem 1.5rem;
+    box-shadow: 0 4px 18px rgba(123, 97, 255, 0.10);
+    text-decoration: none;
+    display: inline-block;
+    transition: background .3s, color .3s, transform .18s;
+}
+
+.btn.voltar:hover {
+    background: linear-gradient(90deg, var(--accent1, #7afcf6), var(--accent2, #7b61ff));
+    color: #fff;
+    transform: scale(1.04);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(32px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 700px) {
+    .post-content {
+        padding: 1.2rem 0.5rem;
+    }
+}

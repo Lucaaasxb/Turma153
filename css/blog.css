@@ -1,15 +1,242 @@
-.blog-hero{ padding:1.4rem 0; text-align:left; }
-.blog-controls{ display:flex; gap:12px; align-items:center; margin:1rem 0; }
-.blog-controls input, .blog-controls select{
-  padding:10px 12px; border-radius:10px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:inherit;
+/* ================================
+   BLOG E POSTS - Estilo Moderno
+   ================================ */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.posts-grid{
-  display:grid; gap:1rem; grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+
+/* Corpo */
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
 }
-.post-card{
-  padding:1rem; border-radius:12px; background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03)); border:1px solid rgba(255,255,255,0.03);
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem 0;
 }
-.post-card h3{ margin-top:0 }
-.post-card p{ color:var(--muted) }
-.post-actions{ display:flex; gap:8px; margin-top:0.8rem; }
-.read-btn{ padding:8px 10px; border-radius:8px; background: linear-gradient(90deg,var(--accent2),var(--accent1)); color:#061026; font-weight:700; border:0; cursor:pointer; }
+
+/* Título */
+
+h1 {
+  font-weight: 800;
+  color: var(--accent2, #7b61ff);
+  text-align: center;
+  margin-bottom: 0.7rem;
+  font-size: 2.5rem;
+  letter-spacing: 0.5px;
+  text-shadow: 0 2px 18px rgba(123, 97, 255, 0.10);
+  position: relative;
+}
+
+h1::after {
+  content: '';
+  display: block;
+  margin: 1.1rem auto 0 auto;
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--accent2, #7b61ff), var(--accent1, #7afcf6));
+  opacity: 0.85;
+}
+
+h2 {
+  font-weight: 700;
+  color: var(--accent1, #7afcf6);
+  text-align: center;
+  margin-bottom: 1.2rem;
+  font-size: 1.5rem;
+}
+
+/* Lista de posts */
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.2rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+  animation: fadeInUp 0.7s cubic-bezier(.17, .67, .32, 1);
+}
+
+/* Card do post */
+
+.post-card {
+  background: var(--card, #181c2f);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(2, 6, 23, 0.18);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform .28s, box-shadow .28s, border .22s;
+  cursor: pointer;
+  border: 1.5px solid rgba(123, 97, 255, 0.07);
+  animation: fadeInUp 0.7s cubic-bezier(.17, .67, .32, 1);
+  position: relative;
+}
+
+.post-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--accent2, #7b61ff), var(--accent1, #7afcf6));
+  opacity: 0.18;
+  transition: opacity .22s;
+}
+
+.post-card:hover::before {
+  opacity: 0.38;
+}
+
+.post-card:hover {
+  transform: translateY(-16px) scale(1.035) rotate(-0.5deg);
+  box-shadow: 0 24px 60px rgba(123, 97, 255, 0.18), 0 2px 12px rgba(2, 6, 23, 0.10);
+  border: 1.5px solid var(--accent2, #7b61ff);
+}
+
+/* Imagem do card */
+.post-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 12px rgba(2, 6, 23, 0.08);
+  transition: filter .22s;
+}
+
+.post-card:hover img {
+  filter: brightness(1.08) saturate(1.15);
+}
+
+/* Conteúdo do card */
+.post-card-content {
+  padding: 1.5rem 1.2rem 1.2rem 1.2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.post-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 0.7rem;
+  color: var(--accent1, #7afcf6);
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  text-shadow: 0 2px 12px rgba(122, 252, 246, 0.08);
+}
+
+.post-card p {
+  font-size: 1.08rem;
+  color: var(--muted, #9aa4c0);
+  margin-bottom: 1.1rem;
+  line-height: 1.7;
+}
+
+/* Botão de leitura */
+.post-card a {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--accent2, #7b61ff), var(--accent1, #7afcf6));
+  color: #061026;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 0.7rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(123, 97, 255, 0.10);
+  transition: background .3s, color .3s, transform .18s;
+}
+
+.post-card a:hover {
+  background: linear-gradient(90deg, var(--accent1, #7afcf6), var(--accent2, #7b61ff));
+  color: #fff;
+  transform: scale(1.04);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .posts {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .post-card img {
+    height: 160px;
+  }
+}
+
+/* Página do post */
+
+.post-content {
+  background: var(--card, #181c2f);
+  color: var(--text, #e6eef8);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(2, 6, 23, 0.18);
+  padding: 2.5rem 2rem;
+  max-width: 800px;
+  width: 100%;
+  margin: 2.5rem auto;
+  animation: fadeInUp 0.7s cubic-bezier(.17, .67, .32, 1);
+}
+
+.post-content img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 1.5rem 0;
+}
+
+.post-content h2 {
+  font-size: 2.1rem;
+  margin-bottom: 0.7rem;
+  color: var(--accent1, #7afcf6);
+}
+
+.post-content p {
+  margin-bottom: 1rem;
+  font-size: 1.08rem;
+  color: var(--text, #e6eef8);
+  line-height: 1.7;
+}
+
+/* Dark mode */
+body.dark {
+  background: #1e272e;
+  color: #dcdde1;
+}
+
+body.dark .post-card {
+  background: #2f3640;
+  color: #f5f6fa;
+}
+
+body.dark .post-content {
+  background: #2f3640;
+  color: #f5f6fa;
+}
+
+body.dark .post-card a {
+  background: linear-gradient(135deg, #00cec9, #6c5ce7);
+}
+
+body.dark .post-card a:hover {
+  background: linear-gradient(135deg, #6c5ce7, #00cec9);
+}

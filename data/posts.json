@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "titulo": "Como se preparar para o mercado de trabalho",
+        "data": "2025-05-01",
+        "publicado": true,
+        "autor": "Lucas Brian",
+        "resumo": "Dicas práticas para se destacar nas primeiras entrevistas e estágios.",
+        "conteudo": "<p>Entrar no mercado de trabalho pode parecer desafiador, mas com a preparação certa você pode se destacar. Aqui vão algumas dicas práticas...</p><p>1. Monte um bom portfólio<br>2. Treine entrevistas<br>3. Mantenha-se atualizado</p>",
+        "imagem": "imagens/post1.png"
+    },
+    {
+        "id": 2,
+        "titulo": "Tecnologias em alta em 2025",
+        "resumo": "Descubra quais tecnologias estão moldando o futuro do mercado.",
+        "conteudo": "<p>Em 2025, algumas tecnologias se destacam: Inteligência Artificial, Computação em Nuvem, Desenvolvimento Web Full Stack...</p>",
+        "imagem": "https://source.unsplash.com/600x400/?technology,future"
+    },
+    {
+        "id": 3,
+        "titulo": "Projeto da turma SENAC",
+        "resumo": "Veja como nossa turma está desenvolvendo projetos criativos e inovadores.",
+        "conteudo": "<p>Nosso projeto de portfólio coletivo mostra como cada aluno pode se expressar criativamente e aplicar seus conhecimentos...</p>",
+        "imagem": "https://source.unsplash.com/600x400/?students,teamwork"
+    },
+    {
+        "id": 4,
+        "titulo": "Dicas de design para portfólios",
+        "resumo": "Aprenda princípios básicos de design para criar um portfólio atraente.",
+        "conteudo": "<p>Um bom design é crucial para causar uma boa impressão. Aqui estão alguns princípios básicos...</p><p>1. Simplicidade<br>2. Consistência<br>3. Tipografia</p>",
+        "imagem": "https://source.unsplash.com/600x400/?design,portfolio"
+    },
+    {
+        "id": 5,
+        "titulo": "A importância do networking",
+        "resumo": "Como construir uma rede de contatos pode impulsionar sua carreira.",
+        "conteudo": "<p>Networking é mais do que trocar cartões. É sobre construir relacionamentos genuínos...</p><p>Dicas para começar: participe de eventos, use LinkedIn, mantenha contato.</p>",
+        "imagem": "https://source.unsplash.com/600x400/?networking,people"
+    },
+    {
+        "id": 6,
+        "titulo": "Ferramentas essenciais para desenvolvedores",
+        "resumo": "Conheça as ferramentas que todo desenvolvedor deve dominar.",
+        "conteudo": "<p>Desde editores de código até sistemas de controle de versão, aqui estão algumas ferramentas essenciais...</p><p>1. VSCode<br>2. Git/GitHub<br>3. Postman</p>",
+        "imagem": "https://source.unsplash.com/600x400/?developer,tools"
+    }
+]
